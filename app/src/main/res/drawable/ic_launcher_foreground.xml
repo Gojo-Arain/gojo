@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple placeholder mark: a ring with a notch (stylised "G"). -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F9FAFB"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:pathData="M70,40 A22,22 0 1 0 74,58 L56,58" />
+</vector>
